@@ -5,6 +5,7 @@ The following files are improved in better-typescript-lib:
 
 - [es5.d.ts](./diff/es5.d.ts.md)
 - [dom.generated.d.ts](./diff/dom.generated.d.ts.md)
+- [webworker.generated.d.ts](./diff/webworker.generated.d.ts.md)
 - [es2015.core.d.ts](./diff/es2015.core.d.ts.md)
 - [es2015.collection.d.ts](./diff/es2015.collection.d.ts.md)
 - [es2015.generator.d.ts](./diff/es2015.generator.d.ts.md)

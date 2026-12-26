@@ -187,3 +187,6 @@ const test = async (url: string) => {
     svgParent.getAttribute("id");
   }
 }
+
+// ErrorEvent may carry any thrown value.
+expectType<unknown>(new ErrorEvent("error").error);

@@ -78,6 +78,17 @@ Index: dom.generated.d.ts
    get textContent(): string;
    set textContent(value: string | null);
  }
+@@ -12092,9 +12101,9 @@
+    * The **`error`** read-only property of the ErrorEvent interface returns a JavaScript value, such as an Error or DOMException, representing the error associated with this event.
+    *
+    * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ErrorEvent/error)
+    */
+-  readonly error: any;
++  readonly error: unknown;
+   /**
+    * The **`filename`** read-only property of the ErrorEvent interface returns a string containing the name of the script file in which the error occurred.
+    *
+    * [MDN Reference](https://developer.mozilla.org/docs/Web/API/ErrorEvent/filename)
 @@ -12257,11 +12266,11 @@
   *
   * [MDN Reference](https://developer.mozilla.org/docs/Web/API/EventCounts)
